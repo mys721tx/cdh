@@ -8,7 +8,7 @@ require (
 	github.com/libdns/googleclouddns v1.2.0
 	github.com/libdns/inwx v0.3.1
 	github.com/libdns/libdns v1.1.1
-	github.com/libdns/ovh v1.1.0
+	github.com/libdns/ovh v1.1.1
 	github.com/libdns/porkbun v1.1.0
 	github.com/libdns/rfc2136 v1.0.1
 	github.com/libdns/route53 v1.6.3
@@ -45,7 +45,7 @@ require (
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/googleapis/enterprise-certificate-proxy v0.3.24 // indirect
 	github.com/googleapis/gax-go/v2 v2.27.0 // indirect
-	github.com/ovh/go-ovh v1.7.0 // indirect
+	github.com/ovh/go-ovh v1.10.0 // indirect
 	github.com/pquerna/otp v1.5.0 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.69.0 // indirect
